@@ -1,0 +1,19 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime artifacts
+*.log
+*.tmp
+node_modules/
+__pycache__/
+
+# Local tooling outside the tracked repository
+.tools/
